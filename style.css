@@ -1,0 +1,362 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width:100%;
+    height: 100%;
+    /* scrollbar-width: none; */
+}
+@font-face {
+    font-family: magnetitalic;
+    src: url(/Grocery-store/MagnetTRIAL-Italic-BF66b435fd053bb.otf);
+}
+main{
+    overflow: hidden;
+}
+nav{
+    height: 8vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: rgba(5, 76, 5, 0.777);
+    position: sticky;
+    color: black;
+    color: white;
+    z-index: 999;
+}
+.logo{
+    width: 15%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding-left: 30px;
+}
+.logo h1{
+    font-size: 50px;
+    font-family: magnetitalic;
+}
+.searchbar{
+    width: 35%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+}
+.searchbar input{
+    width: 60%;
+    height: 5vh;
+    border-radius: 40px;
+    padding: 20px;
+    border: none;
+}
+.searchbar i{
+    font-size: 26px;
+}
+.nav-links{
+    width: 50%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 50px;
+    padding-right: 30px;
+}
+.nav-links p{
+    font-size: 24px;
+}
+.nav-links i{
+    font-size: 20px;
+}
+.hero{
+    height: 95vh;
+    width: 100%;
+    position: relative;
+}
+.hero img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    opacity: 0.2;
+}
+.text-container{
+    padding-left: 20px;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+.text-container h1{
+    font-size: 130px;
+    font-weight: 10;
+    text-align: center;
+}
+.text-container p{
+    font-size: 25px;
+    width: 40%;
+    text-align: center;
+}
+.text-container h1 span{
+    color: rgba(5, 76, 5, 0.777);
+}
+.text-container button{
+    font-size: 40px;
+    border-radius: 30px;
+    padding: 10px;
+    width: 15vw;
+    background-color: rgba(5, 76, 5, 0.777);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.popular{
+    height: 50vh;
+    background-color: rgba(5, 76, 5,0.777);
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.popular p{
+    font-size: 60px;
+    display: flex;
+    font-family: magnetitalic;
+    position: absolute;
+    color: beige;
+    margin: 25px;
+    z-index: 999;
+}
+.box-container1{
+    display: flex;
+    height: 65%;
+    width: 90%;
+    top: 50px;
+    position: absolute;
+    gap: 40px;
+    margin: 100px;
+}
+.box1{
+    height: 90%;
+    width: 20%;
+    background-color: white;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    overflow: hidden;
+    border: 3px solid black;
+}
+.box1 h1{
+    padding-top: 20px;
+    font-size: 35px;
+    z-index: 999;
+    color: black;
+    font-family: magnetlight;
+}
+.box1 img{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.featured{
+    height: 100vh;
+    background-color: rgb(245, 245, 220);
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    font-family: magnetlight;
+}
+.featured h1{
+    height: 10%;
+    width: 100%;
+    font-size: 60px;
+    display: flex;
+    font-family: magnetitalic;
+    position: absolute;
+    color: rgba(5, 76, 5, 0.777);
+    z-index: 999;
+    margin-left: 2.5%;
+    margin-top: 1%;
+}
+.bo{
+    height: 100%;
+    width: 100%;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+}
+.box-container{
+    height: 40%;
+    width: 95%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.box{
+    height: 100%;
+    width: 25%;
+    background-color: rgba(5, 76, 5, 0.777);
+    display: flex;
+    align-items: end;
+    justify-content: start;
+}
+.overlay{
+    background-color: white;
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 5px;
+}
+.overlay h2{
+    font-size: 30px;
+}
+.overlay p{
+    font-size: 20px;
+}
+.overlay button{
+    padding: 10px;
+    border-radius: 15px;
+    background-color: rgba(5, 76, 5, 0.777);
+    color: white;
+    font-size: 18px;
+}
+.offer{
+    height: 80vh;
+    background-color: beige;
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.bo-container{
+    background-color: rgba(5, 76, 5, 0.777);
+    margin: 45px; 
+    position: absolute;
+    height: 90%;
+    width: 95%;
+    padding: 40px;
+    display: flex;
+    gap: 40px;
+}
+.l{
+    height: 99%;
+    width: 55%;
+    background-color: white;
+    position: relative;
+}
+.mid{
+    height: 99%;
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    position: relative;
+}
+.up ,.bottom{
+    height: 50%;
+    width: 100%;
+    background-color: white;
+}
+.up{
+    top: 0;
+}
+.bottom{
+    bottom: 0;
+}
+.r{
+    height: 99%;
+    width: 25%;
+    background-color: white;
+}
+.ribbon{
+    height: 350px;
+    width: 250px;
+    position: absolute;
+    top: 0;
+    right: 20px;
+    background: rgba(5, 76, 5, 0.777);
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    font-family: magnetlight;
+}
+.ribbon h1{
+    font-size: 90px;
+}
+.ribbon p{
+    font-size: 30px;
+}
+footer{
+    width:100%;
+    height: 30vh;
+    font-family:magnetlight;
+    color: beige;
+}
+.top{
+    height: 80%;
+    width: 100%;
+    background-color: rgba(5, 76, 5, 0.777);
+    display: flex;
+    padding: 2%;
+    gap: 700px;
+    justify-content: center;
+    align-items: center;
+}
+.left h2{
+    font-size: 50px;
+    margin-bottom: 25px;
+}
+.left p{
+    font-size: 25px;
+}
+.sec{
+    display: flex;
+    gap: 100px;
+}
+.con{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.con h4{
+    font-size: 25px;
+}
+.con p{
+    font-size: 15px;
+}
+.down{
+    height: 20%;
+    width: 100%;
+    background-color: beige;
+    color: rgba(5, 76, 5, 0.777);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2%;
+    font-size: 25px;
+}
+.ri {
+    display: flex;
+    gap: 30px;
+}
+.ri p{
+    font-size: 20px;
+}
